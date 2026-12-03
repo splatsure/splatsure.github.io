@@ -161,6 +161,8 @@ strings are normalised. Read any of them as reference code, and borrow freely:
 - **[Speedy-Splat](https://speedysplat.github.io/)** — [source](https://github.com/speedysplat/speedysplat.github.io)
 - **[SpeeDe3DGS](https://speede3dgs.github.io/)** — [source](https://github.com/speede3dgs/speede3dgs.github.io)
 - **[TransFIRA](https://transfira.github.io/)** — [source](https://github.com/transfira/transfira.github.io)
+- **[DreamTour](https://dreamtourls.github.io/)** — [source](https://github.com/dreamtourls/dreamtourls.github.io)
+- **[RecallWorld](https://recallworld.github.io/)** — [source](https://github.com/recallworld/recallworld.github.io)
 
 My personal site, **[tuallen.github.io](https://tuallen.github.io/)**
 ([source](https://github.com/tuallen/tuallen.github.io)), is a separate lineage — a different

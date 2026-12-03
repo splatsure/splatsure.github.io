@@ -224,9 +224,12 @@ body {
 }
 
 /* The viewport's own padding exists to give the active slide's shadow somewhere to
-   fall; below the track that shadow is already clear of the controls. */
+   fall; below the track that shadow is already clear of the controls. The edge fade
+   in slideshow.css pulls the viewport up by 30px with a negative margin, so 30px of
+   padding here nets to no extra space (0px alone would let the track overlap the
+   controls and swallow their clicks). */
 .slideshow .slideshow-viewport {
-  padding-bottom: 0;
+  padding-bottom: 30px;
 }
 
 /* ---- Figures ----

@@ -187,6 +187,9 @@
     </script>
 
 
+    <!-- The teaser comparison's poster is the first thing painted, so it is fetched early. -->
+    <link rel="preload" href="./static/images/church_poster.jpg?v=2026.12.05.1" as="image" fetchpriority="high">
+
     <!-- Fonts. Noto Sans is self-hosted (see tools/build-webfonts.sh); Google
          Sans is proprietary, so it stays on Google's CDN but loads without
          blocking first paint, falling back to Noto Sans until it arrives. -->
@@ -349,7 +352,7 @@
                     poster="static/images/church_poster.jpg?v=2026.12.05.1" onplay="resizeAndPlay(this)"
                     aria-label="Source video for the Church comparison slider: SRGS and SplatSuRe renders side by side">
                             <source src="static/videos/church_compressed.av1.mp4?v=2026.12.05.1"
-                                type='video/mp4; codecs="av01"'>
+                                type='video/mp4; codecs="av01.0.05M.08"'>
                             <source src="static/videos/church_compressed.mp4?v=2026.12.05.1" type="video/mp4">
                         </video>
                     <canvas class="videoMerge" id="v1Merge" role="img"

@@ -104,6 +104,13 @@ body {
   aspect-ratio: 976 / 544;
 }
 
+/* video_comparison.js caps the teaser at 80% of the window height and then narrows the
+   container to the canvas. Applying the same cap here reserves that final width before the
+   clip loads, so the teaser does not shrink sideways (a layout shift) when the script runs. */
+.hero-teaser .video-compare-container {
+  max-width: min(100%, calc(80vh * 976 / 544));
+}
+
 .videoMerge {
   position: relative;
   top: 0;

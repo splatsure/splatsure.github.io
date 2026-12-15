@@ -27,8 +27,9 @@ Nerfies itself. The version here has been rewritten around a `ResizeObserver`.
 **Libraries.** [Bulma](https://bulma.io/) (MIT), purged to the rules this page uses;
 [Font Awesome](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/)
 (SIL OFL 1.1), subset to the glyphs in use; [Noto Sans](https://fonts.google.com/noto/specimen/Noto+Sans)
-(SIL OFL 1.1), self-hosted; [MathJax](https://www.mathjax.org/) and
-[PDF.js](https://mozilla.github.io/pdf.js/) (Apache 2.0), both loaded from a CDN on demand.
+(SIL OFL 1.1), self-hosted; [MathJax](https://www.mathjax.org/) 3.2.2 and
+[PDF.js](https://mozilla.github.io/pdf.js/) 3.11.174 (Apache 2.0), vendored unmodified in `static/vendor/`
+with their LICENSE files (PDF.js loaded on demand).
 
 **Licence.** The Nerfies template is released under
 [CC BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/), so this site is offered under the
@@ -51,12 +52,19 @@ terms along.
   maintaining by hand, and refuses to finish if a glyph is missing an outline or a stylesheet
   rule.
 - **Media loaded on demand.** The results carousel's images are promoted from `loading="lazy"`
-  only once the carousel itself is on screen — an off-screen slide never enters the viewport by
+  only once the carousel comes within a screen of the viewport (a timer falls back to loading
+  them if the observer never reports) — an off-screen slide never enters the viewport by
   scrolling, so the browser would otherwise defer it indefinitely and the first step round the
   ring would show empty boxes. The one video here is the hero comparison slider, which is above
   the fold and eager by design: the slider initialises from its own `onplay` handler.
 - **Dual-codec video delivery.** The hero comparison prefers AV1 and retains its existing
-  fast-start H.264 source as a compatibility fallback.
+  fast-start H.264 source as a compatibility fallback. The AV1 `<source>` carries its full codec
+  string (`av01.0.05M.08`): browsers reject a bare `av01` and would always fall through to H.264.
+  Its poster is preloaded, and the 80%-of-window cap the slider applies is mirrored in CSS so
+  the box does not narrow when the script runs.
+- **No third-party libraries.** MathJax and PDF.js are served from `static/vendor/`, the exact
+  releases the page used to fetch from jsDelivr and cdnjs. The page's remaining third-party
+  requests are Google Fonts (Google Sans), the Google Analytics tag and the YouTube embed.
 - **Space reserved before decode.** Images and canvases declare their source aspect ratio, so
   nothing shifts as media arrives.
 - **`cache_bust.py`** stamps a version query on every local asset — in the HTML, in `url()`
@@ -138,6 +146,7 @@ terms along.
 │   │   └── video_comparison.js   # canvas-drawn split video
 │   ├── webfonts/            # subset icon fonts + Noto Sans
 │   ├── images/              # stills, figures, favicons
+│   ├── vendor/              # MathJax 3.2.2 and PDF.js 3.11.174, each with its LICENSE
 │   ├── videos/              # web-delivery encodes
 │   └── files/               # poster PDF + its scaled-down viewer copy
 ├── tools/
@@ -158,7 +167,7 @@ terms along.
 - **Video comparison sliders** (`video_comparison.js`)  
   Side-by-side video with a draggable divider, drawn to a canvas. On desktop the divider snaps back to its 50/50 default when the pointer leaves. The draw loop runs only while the canvas is on screen and the clip is playing, so two sliders do not burn CPU for the whole page. The backing store is capped at 2× DPR — beyond that the extra pixels cost real per-frame time for no perceptible gain. The container is sized to the canvas, so the rounded, shadowed surface always coincides with the picture.
 - **In-page PDF viewer** (`pdf-modal.js`)  
-  Opens any PDF link in a focus-trapped overlay, loading PDF.js from cdnjs on first use rather than shipping it, and falling back to the browser's own viewer on mobile. A poster link is rewritten to its `_viewer.pdf` twin before being handed to the iframe — a conference poster is authored at print resolution, so the original is several megabytes that no on-screen reader needs.
+  Opens any PDF link in a focus-trapped overlay, loading the vendored PDF.js (`static/vendor/pdfjs`) on first use, and falling back to the browser's own viewer on mobile. A poster link is rewritten to its `_viewer.pdf` twin before being handed to the iframe — a conference poster is authored at print resolution, so the original is several megabytes that no on-screen reader needs.
 - **Footer colophon** (`.colophon` in `theme.css`)  
   Copyright, theme toggle and source link on one line, after the row of paper glyphs. The two `&middot;` separators are literal text in the markup: they are punctuation between three peers, not decoration. The toggle is a `<button>` rather than an `<a>` because it acts on this page instead of going anywhere, and it inherits its `font-size` from the line rather than being pinned to the glyph row's 25px, so it stays the size of the copyright beside it at every breakpoint. The source glyph takes the glyph row's lift-and-glow on hover rather than the sliding underline that every other link inside a `.content` paragraph gets — hence the `:not(.colophon)` on those prose selectors. The toggle is excluded from the lift, since it already answers a hover by setting the sun and raising the moon. The copyright year is the paper's publication year, not the current one: these pages are archival, so a fixed year needs no yearly re-stamping and cannot drift.
 
@@ -190,7 +199,7 @@ noted above.
 ## Local development
 
 ```sh
-./run_server.sh          # serve at http://localhost:8000
+./run_server.sh          # serve at http://127.0.0.1:8000 (loopback only)
 python3 cache_bust.py    # dry run: show which asset versions would change
 python3 cache_bust.py --apply
 tools/build-webfonts.sh  # regenerate the font subsets after adding an icon

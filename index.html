@@ -185,34 +185,34 @@
 
 
     <!-- The teaser comparison's poster is the first thing painted, so it is fetched early. -->
-    <link rel="preload" href="./static/images/church_poster.jpg?v=2026.12.15" as="image" fetchpriority="high">
+    <link rel="preload" href="./static/images/church_poster.jpg?v=2026.12.22" as="image" fetchpriority="high">
 
     <!-- Font. Inter is self-hosted (static/css/inter.css, SIL OFL 1.1): one variable file covers
          every weight and size on the page, so there is no request to Google Fonts. -->
-    <link rel="preload" href="./static/webfonts/inter-latin.woff2?v=2026.12.15" as="font"
+    <link rel="preload" href="./static/webfonts/inter-latin.woff2?v=2026.12.22" as="font"
         type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="./static/css/inter.css?v=2026.12.15">
+    <link rel="stylesheet" href="./static/css/inter.css?v=2026.12.22">
 
-    <link rel="stylesheet" href="./static/css/bulma.min.css?v=2026.12.15">
-    <link rel="stylesheet" href="./static/css/theme.css?v=2026.12.15">
-    <link rel="stylesheet" href="./static/css/rhythm.css?v=2026.12.15">
-    <link rel="stylesheet" href="./static/css/icons.css?v=2026.12.15">
-    <link rel="stylesheet" href="./static/css/slideshow.css?v=2026.12.15">
-    <link rel="stylesheet" href="./static/css/pdf-modal.css?v=2026.12.15">
-    <link rel="stylesheet" href="./static/css/index.css?v=2026.12.15">
-    <link rel="stylesheet" href="./static/css/interactions.css?v=2026.12.15">
-    <link rel="icon" href="./static/images/favicon.svg?v=2026.12.15" type="image/svg+xml">
-    <link rel="icon" href="./static/images/favicon.png?v=2026.12.15" type="image/png" sizes="32x32">
-    <link rel="icon" href="./static/images/favicon.ico?v=2026.12.15" sizes="any">
-    <link rel="apple-touch-icon" href="./static/images/favicon.png?v=2026.12.15">
+    <link rel="stylesheet" href="./static/css/bulma.min.css?v=2026.12.22">
+    <link rel="stylesheet" href="./static/css/theme.css?v=2026.12.22">
+    <link rel="stylesheet" href="./static/css/rhythm.css?v=2026.12.22">
+    <link rel="stylesheet" href="./static/css/icons.css?v=2026.12.22">
+    <link rel="stylesheet" href="./static/css/slideshow.css?v=2026.12.22">
+    <link rel="stylesheet" href="./static/css/pdf-modal.css?v=2026.12.22">
+    <link rel="stylesheet" href="./static/css/index.css?v=2026.12.22">
+    <link rel="stylesheet" href="./static/css/interactions.css?v=2026.12.22">
+    <link rel="icon" href="./static/images/favicon.svg?v=2026.12.22" type="image/svg+xml">
+    <link rel="icon" href="./static/images/favicon.png?v=2026.12.22" type="image/png" sizes="32x32">
+    <link rel="icon" href="./static/images/favicon.ico?v=2026.12.22" sizes="any">
+    <link rel="apple-touch-icon" href="./static/images/favicon.png?v=2026.12.22">
 
-    <script defer src="./static/js/video_comparison.js?v=2026.12.15"></script>
-    <script defer src="./static/js/slideshow.js?v=2026.12.15"></script>
-    <script defer src="./static/js/script.js?v=2026.12.15"></script>
-    <script defer src="./static/js/pdf-modal.js?v=2026.12.15"></script>
-    <script defer src="./static/js/theme-switcher.js?v=2026.12.15"></script>
-    <script defer src="./static/js/math-fit.js?v=2026.12.15"></script>
-    <script defer src="./static/js/spotlight.js?v=2026.12.15"></script>
+    <script defer src="./static/js/video_comparison.js?v=2026.12.22"></script>
+    <script defer src="./static/js/slideshow.js?v=2026.12.22"></script>
+    <script defer src="./static/js/script.js?v=2026.12.22"></script>
+    <script defer src="./static/js/pdf-modal.js?v=2026.12.22"></script>
+    <script defer src="./static/js/theme-switcher.js?v=2026.12.22"></script>
+    <script defer src="./static/js/math-fit.js?v=2026.12.22"></script>
+    <script defer src="./static/js/spotlight.js?v=2026.12.22"></script>
     <!-- tex-chtml, not tex-mml-chtml: the -mml- bundle adds a MathML *input*
          processor and there is no <math> markup on this page, so it was dead
          weight. Same CHTML output, so equations render identically. The config
@@ -232,7 +232,7 @@
             }
         };
     </script>
-    <script id="MathJax-script" async src="./static/vendor/mathjax/es5/tex-chtml.js?v=2026.12.15"></script>
+    <script id="MathJax-script" async src="./static/vendor/mathjax/es5/tex-chtml.js?v=2026.12.22"></script>
 
 </head>
 
@@ -297,7 +297,7 @@
                                     </a>
                                     </span>
                                     <span class="link-block">
-                                    <a href="static/files/splatsure_poster.pdf?v=2026.12.15"
+                                    <a href="static/files/splatsure_poster.pdf?v=2026.12.22"
                                     title="SplatSuRe: Selective Super-Resolution for Multi-view Consistent 3D Gaussian Splatting"
                                     class="external-link button is-normal is-rounded is-dark" target="_blank"
                                     rel="noopener noreferrer">
@@ -340,11 +340,11 @@
                 <div class="container is-centered">
                     <div class="video-compare-container">
                         <video class="video" id="v1" loop playsinline autoplay muted
-                    poster="static/images/church_poster.jpg?v=2026.12.15" onplay="resizeAndPlay(this)"
+                    poster="static/images/church_poster.jpg?v=2026.12.22" onplay="resizeAndPlay(this)"
                     aria-label="Source video for the Church comparison slider: SRGS and SplatSuRe renders side by side">
-                            <source src="static/videos/church_compressed.av1.mp4?v=2026.12.15"
+                            <source src="static/videos/church_compressed.av1.mp4?v=2026.12.22"
                                 type='video/mp4; codecs="av01.0.05M.08"'>
-                            <source src="static/videos/church_compressed.mp4?v=2026.12.15" type="video/mp4">
+                            <source src="static/videos/church_compressed.mp4?v=2026.12.22" type="video/mp4">
                         </video>
                     <canvas class="videoMerge" id="v1Merge" role="img"
                     aria-label="Interactive comparison slider on the Church scene at 4x super-resolution: SRGS [Feng et al.] at 22.54 PSNR and 0.2936 LPIPS on the left half and SplatSuRe (ours) at 23.18 PSNR and 0.2719 LPIPS on the right half, with a draggable divider between them"></canvas>
@@ -403,7 +403,7 @@
                             blurred regions in the model.
                         </p>
 
-                        <img width="1536" height="472" src="static/images/pipeline.webp?v=2026.12.15" alt="SplatSuRe pipeline"
+                        <img width="1536" height="472" src="static/images/pipeline.webp?v=2026.12.22" alt="SplatSuRe pipeline"
                         class="paper-figure" loading="lazy">
 
                         <p>
@@ -440,7 +440,7 @@
                         </p>
 
                         <div class="figure-centered">
-                            <img width="1400" height="1300" src="static/images/disparity.webp?v=2026.12.15"
+                            <img width="1400" height="1300" src="static/images/disparity.webp?v=2026.12.22"
                                 alt="Multi-view sampling disparity" loading="lazy">
                         </div>
 
@@ -564,7 +564,7 @@
                                             <div class="column is-half">
                                                 <div class="bal-container-small" style="aspect-ratio: 980 / 544;">
                                                     <div class="bal-after">
-                                                        <img width="980" height="544" src="./static/images/tnt_train.00000.srgs_manualBubbles.webp?v=2026.12.15"
+                                                        <img width="980" height="544" src="./static/images/tnt_train.00000.srgs_manualBubbles.webp?v=2026.12.22"
                                                         alt="SRGS [Feng et al.] result on Train scene" loading="lazy">
                                                         <div class="bal-afterPosition afterLabel">
                                                             SRGS [Feng et al.]
@@ -572,7 +572,7 @@
                                                     </div>
                                                     <div class="bal-before">
                                                         <div class="bal-before-inset">
-                                                            <img width="980" height="544" src="./static/images/tnt_train.00000.ours_manualBubbles.webp?v=2026.12.15"
+                                                            <img width="980" height="544" src="./static/images/tnt_train.00000.ours_manualBubbles.webp?v=2026.12.22"
                                                             alt="SplatSuRe result on Train scene" loading="lazy">
                                                             <div class="bal-beforePosition beforeLabel">
                                                                 SplatSuRe (Ours)
@@ -588,7 +588,7 @@
                                             <div class="column is-half">
                                                 <div class="bal-container-small" style="aspect-ratio: 980 / 544;">
                                                     <div class="bal-after">
-                                                        <img width="980" height="544" src="./static/images/tnt_truck.00031.srgs_manualBubbles.webp?v=2026.12.15"
+                                                        <img width="980" height="544" src="./static/images/tnt_truck.00031.srgs_manualBubbles.webp?v=2026.12.22"
                                                         alt="SRGS [Feng et al.] result on Truck scene" loading="lazy">
                                                         <div class="bal-afterPosition afterLabel">
                                                             SRGS [Feng et al.]
@@ -596,7 +596,7 @@
                                                     </div>
                                                     <div class="bal-before">
                                                         <div class="bal-before-inset">
-                                                            <img width="980" height="544" src="./static/images/tnt_truck.00031.ours_manualBubbles.webp?v=2026.12.15"
+                                                            <img width="980" height="544" src="./static/images/tnt_truck.00031.ours_manualBubbles.webp?v=2026.12.22"
                                                             alt="SplatSuRe result on Truck scene" loading="lazy">
                                                             <div class="bal-beforePosition beforeLabel">
                                                                 SplatSuRe (Ours)
@@ -612,7 +612,7 @@
                                             <div class="column is-half">
                                                 <div class="bal-container-small" style="aspect-ratio: 980 / 544;">
                                                     <div class="bal-after">
-                                                        <img width="980" height="544" src="./static/images/tnt_ballroom.00028.srgs_manualBubbles.webp?v=2026.12.15"
+                                                        <img width="980" height="544" src="./static/images/tnt_ballroom.00028.srgs_manualBubbles.webp?v=2026.12.22"
                                                         alt="SRGS [Feng et al.] result on Ballroom scene" loading="lazy">
                                                         <div class="bal-afterPosition afterLabel">
                                                             SRGS [Feng et al.]
@@ -620,7 +620,7 @@
                                                     </div>
                                                     <div class="bal-before">
                                                         <div class="bal-before-inset">
-                                                            <img width="980" height="544" src="./static/images/tnt_ballroom.00028.ours_manualBubbles.webp?v=2026.12.15"
+                                                            <img width="980" height="544" src="./static/images/tnt_ballroom.00028.ours_manualBubbles.webp?v=2026.12.22"
                                                             alt="SplatSuRe result on Ballroom scene" loading="lazy">
                                                             <div class="bal-beforePosition beforeLabel">
                                                                 SplatSuRe (Ours)
@@ -636,7 +636,7 @@
                                             <div class="column is-half">
                                                 <div class="bal-container-small" style="aspect-ratio: 976 / 544;">
                                                     <div class="bal-after">
-                                                        <img width="976" height="544" src="./static/images/tnt_horse.00008.srgs_manualBubbles.webp?v=2026.12.15"
+                                                        <img width="976" height="544" src="./static/images/tnt_horse.00008.srgs_manualBubbles.webp?v=2026.12.22"
                                                         alt="SRGS [Feng et al.] result on Horse scene" loading="lazy">
                                                         <div class="bal-afterPosition afterLabel">
                                                             SRGS [Feng et al.]
@@ -644,7 +644,7 @@
                                                     </div>
                                                     <div class="bal-before">
                                                         <div class="bal-before-inset">
-                                                            <img width="976" height="544" src="./static/images/tnt_horse.00008.ours_manualBubbles.webp?v=2026.12.15"
+                                                            <img width="976" height="544" src="./static/images/tnt_horse.00008.ours_manualBubbles.webp?v=2026.12.22"
                                                             alt="SplatSuRe result on Horse scene" loading="lazy">
                                                             <div class="bal-beforePosition beforeLabel">
                                                                 SplatSuRe (Ours)
@@ -664,7 +664,7 @@
                                             <div class="column is-half">
                                                 <div class="bal-container-small" style="aspect-ratio: 976 / 544;">
                                                     <div class="bal-after">
-                                                        <img width="976" height="544" src="./static/images/tnt_barn.00051.srgs_manualBubbles.webp?v=2026.12.15"
+                                                        <img width="976" height="544" src="./static/images/tnt_barn.00051.srgs_manualBubbles.webp?v=2026.12.22"
                                                         alt="SRGS [Feng et al.] result on Barn scene" loading="lazy">
                                                         <div class="bal-afterPosition afterLabel">
                                                             SRGS [Feng et al.]
@@ -672,7 +672,7 @@
                                                     </div>
                                                     <div class="bal-before">
                                                         <div class="bal-before-inset">
-                                                            <img width="976" height="544" src="./static/images/tnt_barn.00051.ours_manualBubbles.webp?v=2026.12.15"
+                                                            <img width="976" height="544" src="./static/images/tnt_barn.00051.ours_manualBubbles.webp?v=2026.12.22"
                                                             alt="SplatSuRe result on Barn scene" loading="lazy">
                                                             <div class="bal-beforePosition beforeLabel">
                                                                 SplatSuRe (Ours)
@@ -688,7 +688,7 @@
                                             <div class="column is-half">
                                                 <div class="bal-container-small" style="aspect-ratio: 980 / 544;">
                                                     <div class="bal-after">
-                                                        <img width="980" height="544" src="./static/images/tnt_caterpillar.00004.srgs_manualBubbles.webp?v=2026.12.15"
+                                                        <img width="980" height="544" src="./static/images/tnt_caterpillar.00004.srgs_manualBubbles.webp?v=2026.12.22"
                                                         alt="SRGS [Feng et al.] result on Caterpillar scene" loading="lazy">
                                                         <div class="bal-afterPosition afterLabel">
                                                             SRGS [Feng et al.]
@@ -696,7 +696,7 @@
                                                     </div>
                                                     <div class="bal-before">
                                                         <div class="bal-before-inset">
-                                                            <img width="980" height="544" src="./static/images/tnt_caterpillar.00004.ours_manualBubbles.webp?v=2026.12.15"
+                                                            <img width="980" height="544" src="./static/images/tnt_caterpillar.00004.ours_manualBubbles.webp?v=2026.12.22"
                                                             alt="SplatSuRe result on Caterpillar scene" loading="lazy">
                                                             <div class="bal-beforePosition beforeLabel">
                                                                 SplatSuRe (Ours)
@@ -712,7 +712,7 @@
                                             <div class="column is-half">
                                                 <div class="bal-container-small" style="aspect-ratio: 1076 / 548;">
                                                     <div class="bal-after">
-                                                        <img width="1076" height="548" src="./static/images/tnt_lighthouse.00015.srgs_manualBubbles.webp?v=2026.12.15"
+                                                        <img width="1076" height="548" src="./static/images/tnt_lighthouse.00015.srgs_manualBubbles.webp?v=2026.12.22"
                                                         alt="SRGS [Feng et al.] result on Lighthouse scene" loading="lazy">
                                                         <div class="bal-afterPosition afterLabel">
                                                             SRGS [Feng et al.]
@@ -720,7 +720,7 @@
                                                     </div>
                                                     <div class="bal-before">
                                                         <div class="bal-before-inset">
-                                                            <img width="1076" height="548" src="./static/images/tnt_lighthouse.00015.ours_manualBubbles.webp?v=2026.12.15"
+                                                            <img width="1076" height="548" src="./static/images/tnt_lighthouse.00015.ours_manualBubbles.webp?v=2026.12.22"
                                                             alt="SplatSuRe result on Lighthouse scene" loading="lazy">
                                                             <div class="bal-beforePosition beforeLabel">
                                                                 SplatSuRe (Ours)
@@ -736,7 +736,7 @@
                                             <div class="column is-half">
                                                 <div class="bal-container-small" style="aspect-ratio: 1008 / 548;">
                                                     <div class="bal-after">
-                                                        <img width="1008" height="548" src="./static/images/tnt_playground.00010.srgs_manualBubbles.webp?v=2026.12.15"
+                                                        <img width="1008" height="548" src="./static/images/tnt_playground.00010.srgs_manualBubbles.webp?v=2026.12.22"
                                                         alt="SRGS [Feng et al.] result on Playground scene" loading="lazy">
                                                         <div class="bal-afterPosition afterLabel">
                                                             SRGS [Feng et al.]
@@ -744,7 +744,7 @@
                                                     </div>
                                                     <div class="bal-before">
                                                         <div class="bal-before-inset">
-                                                            <img width="1008" height="548" src="./static/images/tnt_playground.00010.ours_manualBubbles.webp?v=2026.12.15"
+                                                            <img width="1008" height="548" src="./static/images/tnt_playground.00010.ours_manualBubbles.webp?v=2026.12.22"
                                                             alt="SplatSuRe result on Playground scene" loading="lazy">
                                                             <div class="bal-beforePosition beforeLabel">
                                                                 SplatSuRe (Ours)
@@ -764,7 +764,7 @@
                                             <div class="column is-half">
                                                 <div class="bal-container-small" style="aspect-ratio: 976 / 544;">
                                                     <div class="bal-after">
-                                                        <img width="976" height="544" src="./static/images/tnt_ignatius.00007.srgs_manualBubbles.webp?v=2026.12.15"
+                                                        <img width="976" height="544" src="./static/images/tnt_ignatius.00007.srgs_manualBubbles.webp?v=2026.12.22"
                                                         alt="SRGS [Feng et al.] result on Ignatius scene" loading="lazy">
                                                         <div class="bal-afterPosition afterLabel">
                                                             SRGS [Feng et al.]
@@ -772,7 +772,7 @@
                                                     </div>
                                                     <div class="bal-before">
                                                         <div class="bal-before-inset">
-                                                            <img width="976" height="544" src="./static/images/tnt_ignatius.00007.ours_manualBubbles.webp?v=2026.12.15"
+                                                            <img width="976" height="544" src="./static/images/tnt_ignatius.00007.ours_manualBubbles.webp?v=2026.12.22"
                                                             alt="SplatSuRe result on Ignatius scene" loading="lazy">
                                                             <div class="bal-beforePosition beforeLabel">
                                                                 SplatSuRe (Ours)
@@ -788,7 +788,7 @@
                                             <div class="column is-half">
                                                 <div class="bal-container-small" style="aspect-ratio: 1072 / 548;">
                                                     <div class="bal-after">
-                                                        <img width="1072" height="548" src="./static/images/tnt_panther.00009.srgs_manualBubbles.webp?v=2026.12.15"
+                                                        <img width="1072" height="548" src="./static/images/tnt_panther.00009.srgs_manualBubbles.webp?v=2026.12.22"
                                                         alt="SRGS [Feng et al.] result on Panther scene" loading="lazy">
                                                         <div class="bal-afterPosition afterLabel">
                                                             SRGS [Feng et al.]
@@ -796,7 +796,7 @@
                                                     </div>
                                                     <div class="bal-before">
                                                         <div class="bal-before-inset">
-                                                            <img width="1072" height="548" src="./static/images/tnt_panther.00009.ours_manualBubbles.webp?v=2026.12.15"
+                                                            <img width="1072" height="548" src="./static/images/tnt_panther.00009.ours_manualBubbles.webp?v=2026.12.22"
                                                             alt="SplatSuRe result on Panther scene" loading="lazy">
                                                             <div class="bal-beforePosition beforeLabel">
                                                                 SplatSuRe (Ours)
@@ -812,7 +812,7 @@
                                             <div class="column is-half">
                                                 <div class="bal-container-small" style="aspect-ratio: 1328 / 876;">
                                                     <div class="bal-after">
-                                                        <img width="1328" height="876" src="./static/images/db_drjohnson.00032.srgs_manualBubbles.webp?v=2026.12.15"
+                                                        <img width="1328" height="876" src="./static/images/db_drjohnson.00032.srgs_manualBubbles.webp?v=2026.12.22"
                                                         alt="SRGS [Feng et al.] result on Dr. Johnson scene" loading="lazy">
                                                         <div class="bal-afterPosition afterLabel">
                                                             SRGS [Feng et al.]*
@@ -820,7 +820,7 @@
                                                     </div>
                                                     <div class="bal-before">
                                                         <div class="bal-before-inset">
-                                                            <img width="1328" height="876" src="./static/images/db_drjohnson.00032.ours_manualBubbles.webp?v=2026.12.15"
+                                                            <img width="1328" height="876" src="./static/images/db_drjohnson.00032.ours_manualBubbles.webp?v=2026.12.22"
                                                             alt="SplatSuRe result on Dr. Johnson scene" loading="lazy">
                                                             <div class="bal-beforePosition beforeLabel">
                                                                 SplatSuRe (Ours)*
@@ -836,7 +836,7 @@
                                             <div class="column is-half">
                                                 <div class="bal-container-small" style="aspect-ratio: 1556 / 1040;">
                                                     <div class="bal-after">
-                                                        <img width="1556" height="1040" src="./static/images/m360_counter.00010.srgs_manualBubbles.webp?v=2026.12.15"
+                                                        <img width="1556" height="1040" src="./static/images/m360_counter.00010.srgs_manualBubbles.webp?v=2026.12.22"
                                                         alt="SRGS [Feng et al.] result on Counter scene" loading="lazy">
                                                         <div class="bal-afterPosition afterLabel">
                                                             SRGS [Feng et al.]
@@ -844,7 +844,7 @@
                                                     </div>
                                                     <div class="bal-before">
                                                         <div class="bal-before-inset">
-                                                            <img width="1556" height="1040" src="./static/images/m360_counter.00010.ours_manualBubbles.webp?v=2026.12.15"
+                                                            <img width="1556" height="1040" src="./static/images/m360_counter.00010.ours_manualBubbles.webp?v=2026.12.22"
                                                             alt="SplatSuRe result on Counter scene" loading="lazy">
                                                             <div class="bal-beforePosition beforeLabel">
                                                                 SplatSuRe (Ours)
@@ -972,7 +972,7 @@
                 aria-label="arXiv abstract page">
                 <i class="ai ai-arxiv" aria-hidden="true"></i>
                 </a>
-                <a class="icon-link" href="static/files/splatsure_poster.pdf?v=2026.12.15" target="_blank"
+                <a class="icon-link" href="static/files/splatsure_poster.pdf?v=2026.12.22" target="_blank"
                 rel="noopener noreferrer"
                 title="SplatSuRe: Selective Super-Resolution for Multi-view Consistent 3D Gaussian Splatting"
                 aria-label="Poster PDF">

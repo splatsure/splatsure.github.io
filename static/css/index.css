@@ -674,3 +674,9 @@ mjx-container:not([display="true"]) {
 }
 
 
+
+/* Space between the BibTeX block and whatever follows it (a note, related papers). */
+.bibtex-container + p,
+.bibtex-container + ul {
+  margin-top: 1em;
+}
